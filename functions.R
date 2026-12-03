@@ -37,8 +37,8 @@ soilSprayToEEC<-function(exposure_chem_data){
   return(c(fsEECOut,sAEECOut))
 }
 seedTreatmentToEEC<-function(exposure_chem_data,pollen_or_nectar,st_pollen=1.8,st_nectar=4.5){
-  if(pollen_or_nectar=="nectar") {sTEECout<-as.numeric(exposure_chem_data$seed_treatment_rate)*0.1*st_nectar}
-  else if(pollen_or_nectar=="pollen"){sTEECout<-as.numeric(exposure_chem_data$seed_treatment_rate)*0.1*st_pollen}
+  if(pollen_or_nectar=="nectar") {sTEECout<-as.numeric(exposure_chem_data$seed_treatment_rate)/0.1*st_nectar/1000}
+  else if(pollen_or_nectar=="pollen"){sTEECout<-as.numeric(exposure_chem_data$seed_treatment_rate)/0.1*st_pollen/1000}
   return(sTEECout)
 }
 
